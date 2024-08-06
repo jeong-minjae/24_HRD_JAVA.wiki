@@ -13,4 +13,4 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 3. \n 제어문자라고한다 
 
 * 첫번째 예제
-https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/Hello.java
+[첫번째 예제](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/Hello.java)
