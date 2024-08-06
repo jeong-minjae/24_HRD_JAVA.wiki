@@ -17,3 +17,12 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 
 * 두번째 예제
 [두번째예제](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest1.java)
+
+* 세번째 예제
+[세번째](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest2.java)
+
+* 네번쨰예제
+[네번째](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest3.java)
+
+* 다섯번째 예제
+[다섯번째](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest4.java)
