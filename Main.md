@@ -26,3 +26,6 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 
 * 다섯번째 예제
 [다섯번째](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest4.java)
+
+* 여섯번째 예제
+[여섯번째](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest5.java)
