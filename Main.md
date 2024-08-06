@@ -14,3 +14,6 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 
 * 첫번째 예제
 [첫번째 예제](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/Hello.java)
+
+* 두번째 예제
+[두번째예제](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest1.java)
