@@ -1,4 +1,4 @@
-# 객체 지향프로그래밍 기초
+## ## # 객체 지향프로그래밍 기초
 ## 자바01
 * 1.자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
@@ -16,6 +16,8 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 [첫번째 예제](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/Hello.java)
 
 * 두번째 예제
+
+
 [두번째예제](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest1.java)
 
 * 세번째 예제
@@ -29,3 +31,16 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 
 * 여섯번째 예제
 [여섯번째](https://github.com/jeong-minjae/24_HRD_JAVA/blob/main/VarTest5.java)
+
+## 자바02
+
+조건문과 반복문
+
+흐름 제어문: 실행흐름을 개발자가 원하는 방향으로 바꿀수있도록 해주는것 
+1. if조건식이 true 이면 블록을 실행하고 false 이면 블록을 실행하지않음
+2. if -else 조건식이 true 이면 블록을 실행하고 flase이면 else블록을 실행한다
+3.switch문 괄호안의 변수값에 따라 해당case로 가서 실행문을 실행  break 가 없다면 다음 case가 연달아 실행  변수값고 동일한 케이스가 없으면 defualt값으로 간다 
+4. 실행문을 반복하는 for문 여러번 반복 설명해주기때문에 코드를 간결하게 해준다 for(초기화식;조건식;증감식) false면 for문이 끝남
+5. while true일경우에 계속해서 반복하고 faalse가 되면 반복을 멈츠고 while 문을 종료
+6.do while 블록 내부를 먼저 실행시키고 실행결과에 대해 따라서 반복실행을 계속할지 결정 
+비교 연산자 흐름제어문인 조건문 반복문에서 실행흐름을 제어할 때 주로사용
