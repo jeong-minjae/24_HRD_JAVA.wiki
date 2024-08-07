@@ -5,6 +5,8 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 
 https://github.com/heegyun/HRD_Java
 
+https://github.com/heegyun/24_HRD_JAVA
+
 https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 
 *2.  자바 
