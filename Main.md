@@ -46,3 +46,4 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 5. while true일경우에 계속해서 반복하고 faalse가 되면 반복을 멈츠고 while 문을 종료
 6.do while 블록 내부를 먼저 실행시키고 실행결과에 대해 따라서 반복실행을 계속할지 결정 
 비교 연산자 흐름제어문인 조건문 반복문에서 실행흐름을 제어할 때 주로사용
+연산자를 활용하여 다양하게 만들수있다 
