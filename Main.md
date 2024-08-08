@@ -65,3 +65,5 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 객체의 상호작용 객체는 다른객체와 서로 상호작용함
 클래스 선언은 클래스명과 동일해야한다 
 클래스 변수 = new 클래스 (); 
+
+메소드 선언 객체의 동작과 실행블록으로 정의하는 것
