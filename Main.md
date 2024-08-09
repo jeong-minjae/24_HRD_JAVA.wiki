@@ -67,3 +67,7 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 클래스 변수 = new 클래스 (); 
 
 메소드 선언 객체의 동작과 실행블록으로 정의하는 것
+
+### 자바04
+
+캡슐화 방법 
