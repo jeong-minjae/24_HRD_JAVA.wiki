@@ -68,7 +68,7 @@ https://school.programmers.co.kr/learn/challenges?order=acceptance_desc&page=1
 
 메소드 선언 객체의 동작과 실행블록으로 정의하는 것
 
-### 자바04
+### 자바05
 
 캡슐화 방법 
 
