@@ -275,3 +275,11 @@ List 컬렉션
 Hash 
 
 Properties
+
+
+### 자바09
+자바는 데이터베이스와 연결해서 데이터 입출력 작업을할수있도록 JDBC 라이브러리를 제공
+
+JDBC Driver 
+JDBC 인터페이스를 구현한것으로 DBMS 마다 별도로 다운ㄷ로드 받아사용
+Driver 매니저 클래스 JDBC driver를 관리하여 D와 연결해서 cnnnection 구현객체를 생성
