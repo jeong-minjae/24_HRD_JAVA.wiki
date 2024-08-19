@@ -283,3 +283,5 @@ Properties
 JDBC Driver 
 JDBC 인터페이스를 구현한것으로 DBMS 마다 별도로 다운ㄷ로드 받아사용
 Driver 매니저 클래스 JDBC driver를 관리하여 D와 연결해서 cnnnection 구현객체를 생성
+
+MySQL
