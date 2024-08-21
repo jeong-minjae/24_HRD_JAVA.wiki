@@ -13,3 +13,6 @@ Main Activity.java 배치된 위젯들의 기능을 구현하는 파일
 < /> 태그인데 열면 열면(열린태그) 닫는다(닫힌태그)
 xmlns sml namespace - smlns <name> =<ulr>
  대규모 프로젝트를 개발할때 중복된 이름으로 충돌방지를 하기위해 namespace 를 사용함 
+
+activity_main_xml 저장위치는 res > layout 폴더
+MayinActivity.java
