@@ -44,8 +44,14 @@ new 연산자는 객체를 Heap이라는 메모리 영역에 메모리 공간을
 자바에서 객체가 아닌것은?
 
 로그 클래스
-
+log.e /log.w /log.i ./log.d
 
  클래스 구성하는 것은 ? 맴버변수(필드) 멤버함수(메서드)
 
+static이라는 키워드가 붙으면 ?
+인스턴스 변수 
+
+4가지 상태 :실행(active) 일시정지(Pause) 정지(Stop) 불실행(inactive)
+
+-onCreate() ,onStart(),onRestart(),onResume(),onPause(),onStop(),onDestroy() 
 
